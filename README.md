@@ -6,7 +6,7 @@ I design and ship production-grade backend systems — from multi-tenant
 APIs and PostgreSQL schemas to ETL pipelines and cloud-deployed AI solutions.
 
 **Currently building:** Conversational AI infrastructure @ Data Pilot  
-**Stack I live in:** Python · FastAPI · PostgreSQL · Redis · Azure · Docker  
-**Also capable of:** Computer vision (YOLO), ML forecasting, GCP integrations
+**Stack I live in:** Python · PostgreSQL . MongoDB · Redis · Cloud Services · Docker  
+**Also capable of:** Computer vision, ML forecasting, Third party integrations
 
 📫 s.hamza@data-pilot.com  
