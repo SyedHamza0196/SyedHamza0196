@@ -9,4 +9,4 @@ APIs and PostgreSQL schemas to ETL pipelines and cloud-deployed AI solutions.
 **Stack I live in:** Python · PostgreSQL . MongoDB · Redis · Cloud Services · Docker  
 **Also capable of:** Computer vision, ML forecasting, Third party integrations
 
-📫 s.hamza@data-pilot.com  
+📫 hamzasyed001230@gmail.com
